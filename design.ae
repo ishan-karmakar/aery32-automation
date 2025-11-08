@@ -1,0 +1,36 @@
+"Glider Name","Untitled"
+"1 Piece of Wood",0
+"Fuselage Length (cm)",29.499185699975396
+"Wing X Location (cm)",8.086172428953404
+"Stabilizer X Location (cm)",19.089082975604438
+"Vertical Tail X Location (cm)",27.624774854283604
+"Mass at the nose (g)",4.722115985533279
+"Throwing Velocity (km/hr)",20
+"Wing Span (cm)",29.443071388557918
+"Wing Root Chord (cm)",5.914498591519008
+"Wing Taper Ratio",0.9633773228127767
+"Wing LE Angle (deg.)",1.4890124741565456
+"Wing Sweep Type",0
+"Stabilizer Span (cm)",8.108615408707582
+"Stabilizer Root Chord (cm)",6.724454910955394
+"Stabilizer Taper Ratio",0.8936396604508141
+"Stabilizer LE Angle (deg.)",1.1238872988727477
+"Stabilizer Sweep Type",0
+"Vertical Tail Height (cm)",2.835594680226222
+"Vertical Tail Root Chord (cm)",5.691416552089169
+"Vertical Tail Taper Ratio",0.9532232693286975
+"Vertical Tail LE Angle (deg.)",3.0992305412121444
+"Vertical Tail Sweep Type",0
+"configuration filename","config.cfg"
+"configuration name","3/16x3/8x36 spruce, 1/8x4x48 balsa"
+"maximum wing span (cm)",30
+"maximum wing width (cm)",7.5
+"wing thickness (cm)",0.15
+"wing density (kg/m^3)",160
+"max fuselage length (cm)",30
+"fuselage mass/length (kg/m)",0.01333
+"fuselage width (top) (cm)",0.4
+"fuselage depth (side) (cm)",1.2
+"max nose mass (grams)",30
+"airfoil section lift coefficient",5.7
+"air density (kg/m^3)",1.22

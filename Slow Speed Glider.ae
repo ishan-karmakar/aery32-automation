@@ -1,0 +1,36 @@
+"Glider Name","Slow Speed Glider"
+"1 Piece of Wood",0
+"Fuselage Length (cm)",29.49919
+"Wing X Location (cm)",8.086172
+"Stabilizer X Location (cm)",19.08908
+"Vertical Tail X Location (cm)",23.80777
+"Mass at the nose (g)",4.722116
+"Throwing Velocity (km/hr)",20
+"Wing Span (cm)",29.44307
+"Wing Root Chord (cm)",5.914499
+"Wing Taper Ratio",.9633773
+"Wing LE Angle (deg.)",1.489012
+"Wing Sweep Type",0
+"Stabilizer Span (cm)",8.108616
+"Stabilizer Root Chord (cm)",6.724455
+"Stabilizer Taper Ratio",.8936397
+"Stabilizer LE Angle (deg.)",1.123887
+"Stabilizer Sweep Type",0
+"Vertical Tail Height (cm)",2.835595
+"Vertical Tail Root Chord (cm)",5.691417
+"Vertical Tail Taper Ratio",.9532233
+"Vertical Tail LE Angle (deg.)",3.099231
+"Vertical Tail Sweep Type",0
+"configuration filename","config.cfg"
+"configuration name","3/16x3/8x36 spruce, 1/8x4x48 balsa"
+"maximum wing span (cm)",30
+"maximum wing width (cm)",7.5
+"wing thickness (cm)",.15
+"wing density (kg/m^3)",160
+"max fuselage length (cm)",30
+"fuselage mass/length (kg/m)",.01333
+"fuselage width (top) (cm)",.4
+"fuselage depth (side) (cm)",1.2
+"max nose mass (grams)",30
+"airfoil section lift coefficient",5.7
+"air density (kg/m^3)",1.22
